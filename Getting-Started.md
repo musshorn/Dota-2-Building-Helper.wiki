@@ -13,4 +13,6 @@ The first step is adding in the required Panorama components
 
 4. Now you need to Initialize the library! Add 	`'buildinghelper'` to the requires list in `addon_game_mode.lua`, and add `BuildingHelper:Init()` somewhere in the code that will only run once (EG `GameMode:InitGameMode()`).
 
-5. You're ready to go! Look at the example buildings and build abilites in the npc_units_custom.txt and npc_abilities_custom.txt to get an idea as to how you should set up your abilities
+5. Finally, copy the buildinghelper folder from `content\dota_addons\samplerts\particles` to `content\dota_addons\YOUR_ADDON\particles`
+
+6. You're ready to go! Look at the example buildings and build abilites in the npc_units_custom.txt and npc_abilities_custom.txt to get an idea as to how you should set up your abilities
