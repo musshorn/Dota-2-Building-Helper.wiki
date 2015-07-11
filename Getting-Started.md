@@ -11,7 +11,7 @@ The first step is adding in the required Panorama components
 
 3. Add or merge the functions from `abilities.lua` in `\game\dota_addons\samplerts\scripts\vscripts` to `\game\dota_addons\YOUR_ADDON\scripts\vscripts\abilities.lua`
 
-4. Now you need to Initialize the library! Add 	`'buildinghelper'` to the requires list in `addon_game_mode.lua`, and add `BuildingHelper:Init()` somewhere in the code that will only run once (EG `GameMode:InitGameMode()`).
+4. Now you need to initialize the library! Add `'buildinghelper'` to the requires list in `addon_game_mode.lua`, and [add these lines](https://github.com/snipplets/Dota-2-Building-Helper/blob/master/game/dota_addons/samplerts/scripts/vscripts/samplerts.lua#L530-L531) to `YOUR_ADDON.lua`
 
 5. Finally, copy the buildinghelper folder from `content\dota_addons\samplerts\particles` to `content\dota_addons\YOUR_ADDON\particles`
 
