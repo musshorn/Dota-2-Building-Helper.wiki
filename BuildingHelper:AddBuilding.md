@@ -2,7 +2,7 @@ This will run you through a "standard" building process. So basically, everythin
 
 It should be called in a generic function that runs on every buildings `OnSpellStart`
 
-Eg
+Eg in `npc_abilities_custom.txt`
 
 ```
 	"OnSpellStart"
@@ -14,6 +14,16 @@ Eg
 		}
 	}
 ```
+and in lua
 
-The `keys` arg will have a heap of callbacks attached to it which are really handy for running game events when buildings hit certain events.
+```
+function build( keys )
+    BuildingHelper:AddBuilding(keys)
 
+    keys:OnConstructionCompleted(function(unit)
+        print("Fin!")
+    end)
+end
+```
+
+The `keys` arg will have a heap of callbacks attached to it which are really handy for running game events when buildings hit certain events. There is a full example in `abilities.lua`
