@@ -1,0 +1,1 @@
+[BuildingHelper:AddBuilding](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:AddBuilding)
