@@ -1,8 +1,22 @@
-The API is broken down into 3 major components, each with there own unique properties:
+The API is broken down into a few major components, each with there own unique properties:
 
+* BuildingHelper functions
 * Building Objects
 * Builder Objects
-* Library Functions
+* Callback Functions
+
+Each function has its own API with more details and sample code/usage.
+
+# BuildingHelper Functions
+
+Use these functions to create buildings. 
+Global accessor variable: `BuildingHelper`
+
+| Method                        | Description                                         |
+|-------------------------------|-----------------------------------------------------|
+| AddBuilding( keys )           | **Must be cast from a unit**. This will run through a standard building process. |
+| PlaceBuilding( keys, location, {instant, pID} )           | This will place a building at a location, skipping the steps in AddBuilding where you select the location. |
+
 
 # Building Objects
 
@@ -33,6 +47,7 @@ These are all fairly self documenting. See the build function in abilities.lua f
 
 | Method                        | Description                                         |
 |-------------------------------|-----------------------------------------------------|
+
 |OnConstructionStarted( callback ) | Callback function is called when construction starts |
 |OnConstructionCompleted( callback ) | Callback function is called when construction completes |
 |OnConstructionFailed( callback ) | Callback function is called if there is a mechanical issue with the building (cant be placed) |
