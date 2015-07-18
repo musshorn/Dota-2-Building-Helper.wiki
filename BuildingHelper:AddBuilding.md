@@ -1,4 +1,4 @@
-# BuildingHelper:AddBuilding( keys )
+## BuildingHelper:AddBuilding( keys )
 
 
 This will run you through a "standard" building process. So basically, everything you see here: http://gfycat.com/ThickGleamingIslandwhistler
