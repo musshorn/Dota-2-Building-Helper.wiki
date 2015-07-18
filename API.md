@@ -14,7 +14,7 @@ Global accessor variable: `BuildingHelper`
 
 | Method                        | Description                                         |
 |-------------------------------|-----------------------------------------------------|
-| AddBuilding( keys )           | **Must be cast from a unit**. This will run through a standard building process. |
+| [AddBuilding( keys )](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:AddBuilding)           | **Must be cast from a unit**. This will run through a standard building process. |
 | PlaceBuilding( keys, location, {instant, pID} )           | This will place a building at a location, skipping the steps in AddBuilding where you select the location. |
 
 
