@@ -1,6 +1,3 @@
-## BuildingHelper:AddBuilding( keys )
-
-
 This will run you through a "standard" building process. So basically, everything you see here: http://gfycat.com/ThickGleamingIslandwhistler
 
 It should be called in a generic function that runs on every buildings `OnSpellStart`
