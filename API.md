@@ -14,8 +14,8 @@ Global accessor variable: `BuildingHelper`
 
 | Method                        | Description                                         |
 |-------------------------------|-----------------------------------------------------|
-| [AddBuilding( keys )](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:AddBuilding)           | **Must be cast from a unit**. This will run through a standard building process. |
-| [PlaceBuilding( keys, location, {instant, pID} )](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:PlaceBuilding)          | This will place a building at a location, skipping the steps in AddBuilding where you select the location. |
+| [AddBuilding](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:AddBuilding)           | **Must be cast from a unit**. This will run through a standard building process. |
+| [PlaceBuilding(player, name, location, snapToGrid, blockGridNav, size)](https://github.com/snipplets/Dota-2-Building-Helper/wiki/BuildingHelper:PlaceBuilding)          | This will place a building at a location, skipping the steps in AddBuilding where the player selects the location. |
 
 
 # Building Objects
