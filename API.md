@@ -47,7 +47,6 @@ These are all fairly self documenting. See the build function in abilities.lua f
 
 | Method                        | Description                                         |
 |-------------------------------|-----------------------------------------------------|
-
 |OnConstructionStarted( callback ) | Callback function is called when construction starts |
 |OnConstructionCompleted( callback ) | Callback function is called when construction completes |
 |OnConstructionFailed( callback ) | Callback function is called if there is a mechanical issue with the building (cant be placed) |
