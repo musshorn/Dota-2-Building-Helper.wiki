@@ -24,7 +24,7 @@ These can be called on any building created with BuildingHelper
 
 | Method                        | Description                                         |
 |-------------------------------|-----------------------------------------------------|
-| RemoveBuilding( bForcedKill ) | Removes a building and clears the gridnav blockers. |
+| [RemoveBuilding( bForcedKill )](https://github.com/snipplets/Dota-2-Building-Helper/wiki/Building:RemoveBuilding) | Removes a building and clears the gridnav blockers. |
 
 
 |Properties                     | Description                                         |
